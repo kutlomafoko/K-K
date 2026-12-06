@@ -62,7 +62,7 @@ const loginOverlay = document.getElementById("loginOverlay");
 const errorMessage = document.getElementById("errorMessage");
 
 // CHANGE THIS TO YOUR SECRET PASSWORD
-const secretPassword = "myhandsome";
+const secretPassword = "HULE";
 
 loginButton.addEventListener("click", unlockSurprise);
 
